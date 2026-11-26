@@ -403,6 +403,14 @@
           "name": "Görevli Ücret",
           "amount": 5500,
           "date": "15.11"
+        },
+      {
+          "id": 17,
+          "type": "income",
+          "category": "diger",
+          "name": "yönetici tesisat ücret",
+          "amount": 600,
+          "date": "15.11"
         }],
       "payments": [
         {
