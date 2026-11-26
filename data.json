@@ -346,7 +346,7 @@
         },
         {
           "aptId": 10,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 11,
@@ -379,24 +379,47 @@
       ]
     },
     "2026-11": {
-      "duesAmount": 400,
-      "transactions": [],
+      "duesAmount": 1000,
+      "transactions": [{
+          "id": 14,
+          "type": "expense",
+          "category": "fatura",
+          "name": "Ekim su",
+          "amount": 345,
+          "date": "16.11"
+        },
+        {
+          "id": 15,
+          "type": "expense",
+          "category": "fatura",
+          "name": "Ekim elektrik",
+          "amount": 90,
+          "date": "16.11"
+        },
+      {
+          "id": 16,
+          "type": "expense",
+          "category": "gorevli",
+          "name": "Görevli Ücret",
+          "amount": 5500,
+          "date": "15.11"
+        }],
       "payments": [
         {
           "aptId": 1,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 2,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 3,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 4,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 5,
@@ -404,39 +427,39 @@
         },
         {
           "aptId": 6,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 7,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 8,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 9,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 10,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 11,
-          "status": "odenmedi"
+          "status": "nakit"
         },
         {
           "aptId": 12,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 13,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 14,
-          "status": "odenmedi"
+          "status": "iban"
         },
         {
           "aptId": 15,
@@ -444,11 +467,11 @@
         },
         {
           "aptId": 16,
-          "status": "odenmedi"
+          "status": "nakit"
         },
         {
           "aptId": 17,
-          "status": "odenmedi"
+          "status": "iban"
         }
       ]
     },
